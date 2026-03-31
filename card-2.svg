@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 940">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b7a78" />
+      <stop offset="100%" stop-color="#84dcc6" />
+    </linearGradient>
+    <pattern id="mesh" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(14)">
+      <path d="M0 0H48M0 0V48" stroke="#123c3d" stroke-width="5" opacity=".35" />
+    </pattern>
+  </defs>
+  <rect width="720" height="940" fill="url(#bg)" />
+  <rect width="720" height="940" fill="url(#mesh)" />
+  <rect x="252" y="250" width="220" height="390" rx="24" fill="#0f6f5d" />
+  <rect x="272" y="275" width="180" height="350" rx="18" fill="#135f54" stroke="#8ce6c5" stroke-width="4" />
+  <text x="360" y="372" text-anchor="middle" font-size="38" font-family="Arial, sans-serif" font-weight="700" fill="#c5f3de">GOOD</text>
+  <text x="360" y="420" text-anchor="middle" font-size="38" font-family="Arial, sans-serif" font-weight="700" fill="#d2c0ff">VIBES,</text>
+  <text x="360" y="468" text-anchor="middle" font-size="38" font-family="Arial, sans-serif" font-weight="700" fill="#f8ff92">GOOD</text>
+  <text x="360" y="516" text-anchor="middle" font-size="38" font-family="Arial, sans-serif" font-weight="700" fill="#ffbbcf">LIVES</text>
+  <circle cx="312" cy="578" r="18" fill="#ff4f7f" />
+  <circle cx="360" cy="578" r="18" fill="#ffd857" />
+  <circle cx="408" cy="578" r="18" fill="#58e7b0" />
+</svg>

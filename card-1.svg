@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 940">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6c4b3d" />
+      <stop offset="100%" stop-color="#c49072" />
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5d3926" />
+      <stop offset="100%" stop-color="#946042" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="940" fill="url(#bg)" />
+  <rect x="0" y="650" width="720" height="290" fill="url(#table)" />
+  <ellipse cx="360" cy="660" rx="270" ry="36" fill="#2f1d14" opacity=".24" />
+  <rect x="330" y="170" width="74" height="340" rx="24" fill="#dfd1b7" />
+  <rect x="346" y="106" width="42" height="90" rx="14" fill="#2c2522" />
+  <rect x="346" y="88" width="42" height="25" rx="8" fill="#4a403c" />
+  <rect x="300" y="250" width="134" height="185" rx="12" fill="#efe1c6" stroke="#8a744b" stroke-width="6" />
+  <text x="367" y="315" text-anchor="middle" font-size="42" font-family="Georgia, serif" fill="#483728">TEQUILA</text>
+  <text x="367" y="360" text-anchor="middle" font-size="30" font-family="Georgia, serif" fill="#483728">Reserva</text>
+  <rect x="120" y="550" width="150" height="98" rx="18" fill="#e8e4df" opacity=".95" />
+  <rect x="145" y="510" width="100" height="55" rx="16" fill="#f9f8f6" opacity=".85" />
+  <ellipse cx="194" cy="665" rx="92" ry="18" fill="#2f1d14" opacity=".16" />
+  <circle cx="470" cy="552" r="48" fill="#c95d2f" />
+  <path d="M432 548c30-34 76-46 104-24" fill="none" stroke="#f39b4a" stroke-width="10" stroke-linecap="round" />
+  <path d="M50 260c160-120 280-150 370-120" fill="none" stroke="#201614" stroke-width="10" opacity=".18" />
+</svg>
